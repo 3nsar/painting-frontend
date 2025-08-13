@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import axios from 'axios';
+import Painting from './Painting';
 
 const App = () => {
 
@@ -19,8 +20,7 @@ const url = "http://localhost:8080/api/paintings";
       {painting.map((item =>{
         return(
           <>
-          <img src={item.img} alt="pic" />
-          <p key={item.id}>{item.name}</p>
+          <Painting img={item.img} name={item.name} />
           </>
         )
       }))}
