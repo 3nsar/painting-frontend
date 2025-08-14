@@ -49,7 +49,7 @@ const [year, setYear] = useState('');
   return (
     <div>
       <form onSubmit={handleSubmit}>
-        <label htmlFor="name">name</label>
+        <label htmlFor="name">Name</label>
         <input 
         type="text"
         id='name'
@@ -57,7 +57,7 @@ const [year, setYear] = useState('');
         onChange={(e) => setName(e.target.value)} 
         />
 
-        <label htmlFor="painter">painter</label>
+        <label htmlFor="painter">Painter</label>
                 
         <input 
         type="text"
@@ -65,7 +65,7 @@ const [year, setYear] = useState('');
         value={painter}
         onChange={(e) => setPainter(e.target.value)} 
         />
-        <label htmlFor="year">year</label>
+        <label htmlFor="year">Year</label>
         <input 
         type="text"
         id='year'
@@ -73,7 +73,7 @@ const [year, setYear] = useState('');
         onChange={(e) => setYear(e.target.value)} 
         />
 
-        <label htmlFor="img">img</label>
+        <label htmlFor="img">Img</label>
         <input 
         type="text"
         id='img'
